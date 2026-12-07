@@ -1,112 +1,137 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '947665058314827');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=947665058314827&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
 
-    
+    fbq('init', '947665058314827');
+    fbq('track', 'PageView');
+    </script>
+
+    <noscript>
+    <img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=947665058314827&ev=PageView&noscript=1"/>
+    </noscript>
+    <!-- End Meta Pixel Code -->
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>CineVerse Hub - Telegram Movie Community</title>
-    <!-- Tailwind CSS for clean styling and responsiveness -->
+
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Font: Inter -->
+
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
     <style>
         body {
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            font-family: 'Inter', sans-serif;
             background-color: #0b0f19;
-            background-image: radial-gradient(circle at top, rgba(225, 29, 72, 0.14), transparent 60%);
+            background-image: radial-gradient(
+                circle at top,
+                rgba(225, 29, 72, 0.14),
+                transparent 60%
+            );
         }
+
         .cinema-card {
             background-color: #131b2e;
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6), 0 0 35px rgba(225, 29, 72, 0.12);
+            border: 1px solid rgba(255,255,255,0.08);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.6),
+                        0 0 35px rgba(225,29,72,0.12);
         }
+
         .avatar-glow {
-            box-shadow: 0 0 25px rgba(225, 29, 72, 0.35);
+            box-shadow: 0 0 25px rgba(225,29,72,0.35);
         }
+
         .cta-gradient {
-            background: linear-gradient(135deg, #f43f5e, #e11d48);
-            box-shadow: 0 8px 24px rgba(225, 29, 72, 0.35);
+            background: linear-gradient(135deg,#f43f5e,#e11d48);
+            box-shadow: 0 8px 24px rgba(225,29,72,0.35);
         }
+
         .cta-gradient:hover {
-            background: linear-gradient(135deg, #fb7185, #e11d48);
-            box-shadow: 0 12px 30px rgba(225, 29, 72, 0.5);
+            background: linear-gradient(135deg,#fb7185,#e11d48);
+            box-shadow: 0 12px 30px rgba(225,29,72,0.5);
         }
     </style>
 </head>
+
 <body class="min-h-screen flex items-center justify-center p-5 text-white antialiased">
 
-    <!-- Main Centered Dark Cinema Card -->
     <main class="cinema-card w-full max-w-[400px] rounded-3xl px-6 py-10 text-center relative overflow-hidden">
-        
-        <!-- Subtle Top Accent Line -->
+
         <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-[#e11d48] to-transparent opacity-80"></div>
 
-        <!-- Top Brand Title -->
-        <header class="text-[26px] font-black tracking-wider mb-7 text-white uppercase">
+        <!-- Brand -->
+        <header class="text-[26px] font-black tracking-wider mb-7 uppercase">
             CINEVERSE <span class="text-[#e11d48]">HUB</span>
         </header>
 
-        <!-- Circular Avatar with Glowing Crimson Border & Cinema Clapperboard SVG -->
+        <!-- Logo -->
         <div class="w-[148px] h-[148px] mx-auto mb-7 rounded-full p-1.5 border-[3px] border-[#e11d48] avatar-glow flex items-center justify-center bg-[#0b0f19]">
-            <div class="w-full h-full rounded-full bg-gradient-to-br from-[#1e293b] to-[#0f172a] flex items-center justify-center overflow-hidden relative">
-                <!-- Cinema Clapperboard & Film Reel Vector Icon -->
-                <svg class="w-20 h-20 text-[#f43f5e]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+
+            <div class="w-full h-full rounded-full bg-gradient-to-br from-[#1e293b] to-[#0f172a] flex items-center justify-center">
+
+                <svg class="w-20 h-20 text-[#f43f5e]"
+                     viewBox="0 0 24 24"
+                     fill="currentColor">
                     <path d="M18 4l2 4h-3l-2-4h-2l2 4h-3l-2-4H8l2 4H7L5 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V4h-4zm-6.75 11.25L10 18l-1.25-2.75L6 14l2.75-1.25L10 10l1.25 2.75L14 14l-2.75 1.25zm5.69-3.31L16 14l-.94-2.06L13 11l2.06-.94L16 8l.94 2.06L19 11l-2.06.94z"/>
                 </svg>
+
             </div>
         </div>
 
-        <!-- Category Pill Badge -->
+        <!-- Category -->
         <div class="inline-block bg-[#e11d48]/15 border border-[#e11d48]/30 text-[#fb7185] text-[11px] font-bold tracking-[1.4px] px-4 py-1.5 rounded-full mb-5 uppercase">
             TELEGRAM MOVIE COMMUNITY
         </div>
 
-        <!-- Bold Main Heading -->
-        <h1 class="text-[28px] font-extrabold text-white mb-3.5 leading-tight tracking-tight">
+        <!-- Heading -->
+        <h1 class="text-[28px] font-extrabold mb-3.5 leading-tight tracking-tight">
             Join Our Telegram
         </h1>
 
-        <!-- Engaging Movie Description -->
+        <!-- Description -->
         <p class="text-[15px] leading-relaxed text-[#94a3b8] mb-8 px-1">
-            Join our CineVerse Hub Telegram channel and get instant updates on latest Bollywood, Hollywood &amp; South dubbed movies, web series, HD releases, and trailers.
+            Join our CineVerse Hub Telegram channel and get instant updates on latest Bollywood, Hollywood & South dubbed movies, web series, HD releases, and trailers.
         </p>
 
-        <!-- Prominent Rounded Crimson Gradient CTA Button -->
-        <a href="https://t.me/+TbxZcbkst6dhZjU1" 
-           target="_blank" 
-           rel="noopener noreferrer"
-           class="cta-gradient flex items-center justify-center gap-2.5 w-full text-white text-[18px] font-bold py-4 px-6 rounded-[14px] transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0">
-            <span class="text-xl" role="img" aria-label="Clapperboard">🎬</span>
+        <!-- Telegram Button -->
+        <a
+            href="https://t.me/+TbxZcbkst6dhZjU1"
+            target="_blank"
+            rel="noopener noreferrer"
+            onclick="if(typeof fbq==='function'){fbq('track','Lead');}"
+            class="cta-gradient flex items-center justify-center gap-2.5 w-full text-white text-[18px] font-bold py-4 px-6 rounded-[14px] transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0">
+
+            <span class="text-xl">🎬</span>
             <span>Join Telegram</span>
+
         </a>
 
-        <!-- Clean Feature Highlights Footer -->
+        <!-- Footer -->
         <footer class="mt-7 pt-5 border-t border-white/10">
+
             <p class="text-xs font-medium tracking-wide text-[#cbd5e1] flex items-center justify-center gap-2">
-                <span>1080p &amp; 4K</span>
+
+                <span>1080p & 4K</span>
                 <span class="text-[#e11d48]">•</span>
                 <span>Fast Links</span>
                 <span class="text-[#e11d48]">•</span>
                 <span>Daily Updates</span>
+
             </p>
+
         </footer>
 
     </main>
